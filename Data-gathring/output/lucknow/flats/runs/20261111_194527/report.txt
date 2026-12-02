@@ -1,0 +1,6 @@
+Real estate scrape run
+Generated: 2026-11-11T19:46:29+05:30
+Pages attempted: 5
+Pages successful: 5
+Listing cards captured: 127
+Failed pages: none

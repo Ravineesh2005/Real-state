@@ -1,0 +1,37 @@
+[
+  {
+    "page": 1,
+    "url": "https://www.99acres.com/flats-in-lucknow-ffid-page-1",
+    "status": "ok",
+    "cards": 27,
+    "fetched_at": "2026-11-11T19:45:49+05:30"
+  },
+  {
+    "page": 2,
+    "url": "https://www.99acres.com/flats-in-lucknow-ffid-page-2",
+    "status": "ok",
+    "cards": 25,
+    "fetched_at": "2026-11-11T19:45:59+05:30"
+  },
+  {
+    "page": 3,
+    "url": "https://www.99acres.com/flats-in-lucknow-ffid-page-3",
+    "status": "ok",
+    "cards": 25,
+    "fetched_at": "2026-11-11T19:46:08+05:30"
+  },
+  {
+    "page": 4,
+    "url": "https://www.99acres.com/flats-in-lucknow-ffid-page-4",
+    "status": "ok",
+    "cards": 25,
+    "fetched_at": "2026-11-11T19:46:19+05:30"
+  },
+  {
+    "page": 5,
+    "url": "https://www.99acres.com/flats-in-lucknow-ffid-page-5",
+    "status": "ok",
+    "cards": 25,
+    "fetched_at": "2026-11-11T19:46:28+05:30"
+  }
+]
